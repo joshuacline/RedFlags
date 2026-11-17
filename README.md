@@ -94,9 +94,11 @@ You'll never get a single penny from me, I can assure you that.
 
 <a href="https://youtu.be/jXvHtpUF9l0" target="_blank"><img src="fogelgangs.jpg" alt=" " width="720"/></a>
 
-- No matter which way you spin it, they're creeps, ***that's a fact.*** Think being a predator makes you a badass? What world are you even living in? Wait until you see what your local prison yard will do with you, tough guys and gals. Or go and have a visit with Samson and snap out of your miserable little lives.
+No matter which way you spin it, they're creeps, ***that's a fact.*** Think being a predator makes you a badass? What world are you even living in? Wait until you see what your local prison yard will do with you, tough guys and gals. Or go and have a visit with Samson and snap out of your miserable little lives.
 
-<a href=" " target="_blank"><img src="doctorsnote.jpg" alt=" " width="720"/></a>
+***Update: Now would be a good time to start listening to upper management*** 💨
+
+<a href="https://youtu.be/BEvyuub_p_s" target="_blank"><img src="doctorsnote.jpg" alt=" " width="720"/></a>
 
 ***AND ANOTHER ONE***
 
