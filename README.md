@@ -96,6 +96,13 @@ You'll never get a single penny from me, I can assure you that.
 
 - No matter which way you spin it, they're creeps, ***that's a fact.*** Think being a predator makes you a badass? What world are you even living in? Wait until you see what your local prison yard will do with you, tough guys and gals. Or go and have a visit with Samson and snap out of your miserable little lives.
 
+<a href=" " target="_blank"><img src="doctorsnote.jpg" alt=" " width="720"/></a>
+
+***AND ANOTHER ONE***
+
+<a href=" " target="_blank"><img src="paparazzi.jpg" alt=" " width="720"/></a>
+
+***/Mic drop***
 ## News: As of 11-1-26, I've left XDA Forums
 <a href=" " target="_blank"><img src="patsythis.jpg" alt=" " width="720"/></a>
 
