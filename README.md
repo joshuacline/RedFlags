@@ -1,10 +1,6 @@
-# The last several years of my life in a nutshell
+## By the time you notice, things may appear like..
 
-<a href=" " target="_blank"><img src="developerkillers.jpg" alt=" " width="720"/></a>
-
-***The modern Zersetzung***
-
-<a href=" " target="_blank"><img src="modernzersetzung.jpg" alt=" " width="720"/></a>
+<a href=" " target="_blank"><img src="optics.jpg" alt=" " width="720"/></a>
 
 ## On the surface
 ***Flags your professional life is being targeted***
@@ -45,6 +41,9 @@
 - 13. Paid stalkers and paparazzi. Have a favorite place you eat at, or what about a trail you visit? We're not talking social experiments, but more along the lines of malicious surveillance. Unironically these risk-taking voyeur types are prone to making blatantly idiotic mistakes. Reports were promptly filed with the police.
 - 14. Coming home to disaster. Every single cord in the entire house has been physically severed in half. Electrical, ethernet, telephone, audio, and cable. Your home has the potential to be used as a warzone to wreck havoc upon you, or anyone else in the vicinity. Several reports were immediately filed with the police.
 
+<details>
+<summary>⚠️👇Proceed With Caution👇⚠️</summary>
+
 # Destroying the remnants of normalcy in a person's life achieves what exactly? 
 - ***A recipe for making monsters through destabilization (of course)***
 
@@ -62,6 +61,8 @@
 
 <a href="https://youtu.be/5sENQNspLC8" target="_blank"><img src="peeparazzi.jpg" alt=" " width="720"/></a>
 
+</details>
+
 ## Your names will be revealed and made public, even if it's the last thing I do
 
 <a href="https://youtu.be/eDuRoPIOBjE" target="_blank"><img src="masspsychosis.jpg" alt=" " width="720"/></a>
@@ -71,10 +72,10 @@
 
 <a href="https://youtu.be/5D3crqpClPY" target="_blank"><img src="attemptedmurder.jpg" alt=" " width="720"/></a>
 
-- What does multi-community extortion look like?
-
 <details>
 <summary>⚠️👇Proceed With Caution👇⚠️</summary>
+
+- What does multi-community collaborative extortion look like?
 
 <a href="https://youtu.be/uaS3xDe1-l8&t=256s" target="_blank"><img src="patternsofproximity.jpg" alt="🤢🤢🤢" width="720"/></a>
 
@@ -129,3 +130,12 @@ When a person has a clean record, the internet boogiemen are left with nothing t
 
 </details>
 
+# The last several years of my life in a nutshell
+
+<a href=" " target="_blank"><img src="developerkillers.jpg" alt=" " width="720"/></a>
+
+Who needs vindication when there's ***this*** out there? 
+
+<a href=" " target="_blank"><img src="modernzersetzung.jpg" alt=" " width="720"/></a>
+
+<a href=" " target="_blank"><img src="tldr.jpg" alt=" " width="720"/></a>
